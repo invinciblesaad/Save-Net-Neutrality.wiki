@@ -1,4 +1,4 @@
-**# Save Net Neutrality: Here's How Github Community Can Protest on Twitter.**
+# Save Net Neutrality: Here's How Github Community Can Protest on Twitter.
 
 Tweet to Your US State Senator. 
 
