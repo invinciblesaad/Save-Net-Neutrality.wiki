@@ -12,11 +12,11 @@ Create a tweet like;
 
 "Dear [Senator Twitter Handle], Silence Means Consent. Save Net Neutrality."
 
-## **Use Hashtags to join the protest: **
+## Use Hashtags to join the protest:
 
 #SaveNetNeutrality, #WeAreAaronSwartz, #SilenceMeansConsent
 
-**### Background of this idea:**
+### Background of this idea:
 
 When SOPA/PIPA bills were furnished back in 2011, Aaron Swartz, the creator of RSS and Co-founder of Reddit stood up and campaigned all over America for internet freedom. 
 
